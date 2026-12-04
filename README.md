@@ -14,11 +14,7 @@
 
 <style>
 
-* {
-
-  box-sizing: border-box;
-
-}
+* { box-sizing: border-box; }
 
 body {
 
@@ -72,29 +68,11 @@ main {
 
 }
 
-h1 {
+h1 { font-size: 32px; margin-bottom: 8px; }
 
-  font-size: 32px;
+.subtitle { color: #8c9bb5; margin-bottom: 45px; }
 
-  margin-bottom: 8px;
-
-}
-
-.subtitle {
-
-  color: #8c9bb5;
-
-  margin-bottom: 45px;
-
-}
-
-.status {
-
-  color: #ff6262;
-
-  margin-bottom: 20px;
-
-}
+.status { color: #ff6262; margin-bottom: 20px; }
 
 .circle {
 
@@ -118,11 +96,7 @@ h1 {
 
 }
 
-.circle span {
-
-  font-size: 55px;
-
-}
+.circle span { font-size: 55px; }
 
 button {
 
@@ -146,11 +120,7 @@ button {
 
 }
 
-button:active {
-
-  transform: scale(0.98);
-
-}
+button:active { transform: scale(0.98); }
 
 .info {
 
@@ -196,19 +166,15 @@ footer {
 
 <div class="status" id="status">● VPN отключён</div>
 
-<div class="circle">
-
-  <span>🔒</span>
-
-</div>
+<div class="circle"><span>🔒</span></div>
 
 <button onclick="showMessage()">Подключиться</button>
 
 <div class="info">
 
-  Добро пожаловать в SA VPN!<br>
+Добро пожаловать в SA VPN!<br>
 
-  Ваше приватное пространство в интернете.
+Ваше приватное пространство в интернете.
 
 </div>
 
