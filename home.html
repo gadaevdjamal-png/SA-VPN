@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>SA VPN</title>
+
+<style>
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  margin: 0;
+
+  background: #070d1b;
+
+  color: white;
+
+  font-family: Arial, sans-serif;
+
+  text-align: center;
+
+  padding: 40px 20px;
+
+}
+
+.logo {
+
+  background: #1264ed;
+
+  width: 75px;
+
+  height: 75px;
+
+  border-radius: 22px;
+
+  margin: 20px auto;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 28px;
+
+  font-weight: bold;
+
+  box-shadow: 0 0 30px #1264ed;
+
+}
+
+h1 {
+
+  font-size: 34px;
+
+  margin-bottom: 5px;
+
+}
+
+p {
+
+  color: #91a4c5;
+
+}
+
+.status {
+
+  margin-top: 40px;
+
+  color: #ff6262;
+
+}
+
+.lock {
+
+  width: 180px;
+
+  height: 180px;
+
+  border: 3px solid #1264ed;
+
+  border-radius: 50%;
+
+  margin: 30px auto;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 65px;
+
+  box-shadow: 0 0 30px #1264ed55;
+
+}
+
+button {
+
+  width: 100%;
+
+  max-width: 350px;
+
+  padding: 19px;
+
+  border: 0;
+
+  border-radius: 15px;
+
+  background: #1264ed;
+
+  color: white;
+
+  font-size: 19px;
+
+  font-weight: bold;
+
+}
+
+.info {
+
+  margin: 35px auto;
+
+  padding: 20px;
+
+  max-width: 350px;
+
+  background: #111d32;
+
+  border-radius: 15px;
+
+  color: #aab9d1;
+
+  line-height: 1.6;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="logo">SA</div>
+
+<h1>SA VPN</h1>
+
+<p>Безопасное подключение</p>
+
+<div class="status" id="status">● VPN отключён</div>
+
+<div class="lock">🔒</div>
+
+<button onclick="connectVPN()">
+
+ПОДКЛЮЧИТЬСЯ
+
+</button>
+
+<div class="info">
+
+Добро пожаловать в SA VPN!<br>
+
+Твоя безопасность и конфиденциальность важны.
+
+</div>
+
+<script>
+
+function connectVPN() {
+
+  alert("SA VPN: для подключения необходимо настроить сервер WireGuard.");
+
+}
+
+</script>
+
+</body>
+
+</html>
